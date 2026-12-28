@@ -2,3 +2,5 @@ streamlit>=1.45.1
 chromadb>=1.0.12
 pypdf>=5.6.0
 groq>=0.26.0
+# chromadb's built-in embedder breaks with tokenizers 1.x
+tokenizers>=0.21,<1
